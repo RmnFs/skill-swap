@@ -1,0 +1,74 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners focusing on chords, rhythm, and basic songs.",
+    "image": "https://i.postimg.cc/v8nn8SXr/guitar.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers to improve fluency and confidence.",
+    "image": "https://i.postimg.cc/mZ99Z6VP/english.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Basic Python Programming",
+    "providerName": "James Liu",
+    "providerEmail": "james@skillswap.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Learn Python fundamentals, loops, conditionals, and simple projects to build strong coding foundations.",
+    "image": "https://i.postimg.cc/VsttsH4L/code.jpg",
+    "category": "Programming"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Digital Illustration for Beginners",
+    "providerName": "Maya Torres",
+    "providerEmail": "maya@skillswap.com",
+    "price": 30,
+    "rating": 4.7,
+    "slotsAvailable": 2,
+    "description": "Introductory course on creating digital art using Procreate or Photoshop. Ideal for aspiring illustrators.",
+    "image": "https://i.postimg.cc/FsQLYgnD/learn.jpg",
+    "category": "Design"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Home Barista Coffee Workshop",
+    "providerName": "Tom Becker",
+    "providerEmail": "tom@skillswap.com",
+    "price": 18,
+    "rating": 4.5,
+    "slotsAvailable": 6,
+    "description": "Learn to brew espresso, pour latte art, and understand coffee beans like a pro barista.",
+    "image": "https://i.postimg.cc/RCttCbGw/coffee.jpg",
+    "category": "Lifestyle"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Yoga for Stress Relief",
+    "providerName": "Anita Sharma",
+    "providerEmail": "anita@skillswap.com",
+    "price": 15,
+    "rating": 4.9,
+    "slotsAvailable": 8,
+    "description": "Gentle yoga routines focusing on breath, mindfulness, and relaxation techniques for stress management.",
+    "image": "https://i.postimg.cc/c4NnvM52/yoga.jpg",
+    "category": "Health & Wellness"
+  }
+]
